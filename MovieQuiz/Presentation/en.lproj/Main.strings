@@ -1,0 +1,15 @@
+
+/* Class = "UIButton"; normalTitle = "Да"; ObjectID = "Noj-Q3-bLg"; */
+"Noj-Q3-bLg.normalTitle" = "Да";
+
+/* Class = "UIButton"; normalTitle = "Нет"; ObjectID = "fGr-TL-TOE"; */
+"fGr-TL-TOE.normalTitle" = "Нет";
+
+/* Class = "UILabel"; text = "0/10:"; ObjectID = "jFL-pN-sRA"; */
+"jFL-pN-sRA.text" = "0/10:";
+
+/* Class = "UILabel"; text = "Вопрос:"; ObjectID = "kJW-0o-F7J"; */
+"kJW-0o-F7J.text" = "Вопрос:";
+
+/* Class = "UILabel"; text = "Рейтинг этого фильма"; ObjectID = "wmi-Uf-LdL"; */
+"wmi-Uf-LdL.text" = "Рейтинг этого фильма";
